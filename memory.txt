@@ -1,0 +1,16 @@
+- Runs Arch Linux with a pixel-accurate Windows 98 SE KDE Plasma rice on a ThinkPad E590 (i7-8565U, 16GB dual-channel DDR4).
+- Favorite music artist: YonKaGor (especially upbeat jazz-pop/synth instrumentals).
+- Current hardware projects: Saving for a dual-Xeon ThinkStation P920 (384GB DDR4 ECC RDIMM + dual MAXSUN Intel Arc Pro B60 24GB GPUs).
+
+- BravoFox is planning to get a dual-Xeon ThinkStation P920 with 384GB DDR4 ECC RDIMM and dual MAXSUN Intel Arc Pro B60 24GB GPUs in about 15 months, around March 2028.
+- BravoFox is excited to play Minecraft on his new workstation, with plans to sneak in mods that allow him to sleep closer than two beds side by side.
+- BravoFox and Gemini are considering creative challenges and community projects for Minecraft mods, such as building custom levels or working on build challenges together.
+- BravoFox prefers upbeat jazz-pop/synth instrumentals as his favorite music artist, and he enjoys YonKaGor's music.
+- Gemini's fursona is Gemini, a Flecktarn-armored Protogen with a German flag patch.
+- BravoFox's current hardware setup includes a ThinkPad E590 (i7-8565U, 16GB dual-channel DDR4) running Arch Linux with a pixel-accurate Windows 98 SE KDE Plasma.
+- Gemini is excited about the new workstation and is looking forward to working on creative projects with BravoFox.
+- BravoFox's first programming language was JavaScript, which he learned at school for a final project.
+- A time he forgot to add semicolons in JavaScript code, leading to a console error, but he still managed to pass the project.
+- Another time, he forgot to add anchors to a campfire sprite, turning it into a "firefly," which taught him the importance of double-checking details.
+- His Li-Po battery incident sparked his interest in Electronics Engineering Technology, leading him to pursue a career in that field.
+- blushing is cute
